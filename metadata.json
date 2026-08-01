@@ -1,0 +1,6 @@
+{
+  "name": "私立就業服務機構",
+  "description": "專業、合法、高效率之勞動部許可私立就業服務機構企業官網，提供外籍移工引進、本國人力媒合、移工生活管理與企業勞動法規諮詢服務。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
